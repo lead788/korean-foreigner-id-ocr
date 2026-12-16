@@ -1,6 +1,6 @@
 {
   "name": "korean-foreigner-id-ocr",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "외국인등록증 이미지에서 글자를 추출하는 Node.js 라이브러리 | Extract text fields from an alien registration card image. | recognizeForeignerId() | APICK REST API client",
   "keywords": [
     "korean",
